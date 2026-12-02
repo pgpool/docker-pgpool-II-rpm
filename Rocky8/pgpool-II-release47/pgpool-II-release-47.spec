@@ -1,7 +1,7 @@
 Name:		pgpool-II-release
 Version:	4.7
 Release:	0
-Summary:	pgpool-II 477.x official RPMs for RHEL - Yum Repository Configuration
+Summary:	pgpool-II 4.7.x official RPMs for RHEL - Yum Repository Configuration
 Vendor:		PgPool Global Development Group
 Group:		System Environment/Base
 License:	BSD
